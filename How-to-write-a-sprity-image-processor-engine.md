@@ -79,9 +79,9 @@ The scale method is called when there is more then one dimension. It is used to 
   * **width** - width of the sprite &lt;*Number*&gt;
   * **height** - height of the sprite &lt;*Number*&gt;
 * **options** - options used for the scaling of the base sprite
-  * **scale** - scale factor for the scaled down sprite
-  * **width** - width of the scaled down sprite
-  * **height** - height of the scaled down sprite
+  * **scale** - scale factor for the scaled down sprite &lt;*Number*&gt;
+  * **width** - width of the scaled down sprite &lt;*Number*&gt;
+  * **height** - height of the scaled down sprite &lt;*Number*&gt;
   * **log** - the log object if the processor needs to write out informations
     * **log** - normal log level function e.g. options.log.log(message) &lt;*Function*&gt;
     * **warn** - warn log level function e.g. options.log.warn(message) &lt;*Function*&gt;
@@ -129,7 +129,7 @@ Have a look at the already existing image processors:
 
 ## Publishing image processor engines
 
-If you want to make your image processor public just publish it to npm as every other npm module. Please add `sprity` to the keywords in your `package.json`. The keyword is a must have if you want to be able to install the package via the [sprity-cli](https://www.npmjs.com/package/sprity-cli).
+If you want to make your image processor public just publish it to npm as every other npm module. Please add `sprity` to the keywords in your `package.json`. The keyword is a must have if you want to be able to install the package via [sprity-cli](https://www.npmjs.com/package/sprity-cli).
 
 Example:
 
