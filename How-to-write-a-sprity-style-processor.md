@@ -23,8 +23,6 @@ The process method is called to create the styles. This is where the template an
   * **layout** - object with the layout data
     * **height** - height of the layout &lt;*Number*&gt;
     * **width** - width of the layout &lt;*Number*&gt;
-    * **baseWidth** - width of the smallest dimension of the tile &lt;*Number*&gt;
-    * **baseHeight** - height of the smallest dimension of the tile &lt;*Number*&gt;
     * **items** - array of objects with information about the tiles &lt;*Array*&gt;
       * **height** - height of the tile &lt;*Number*&gt;
       * **width** - width of the tile &lt;*Number*&gt;
@@ -72,6 +70,7 @@ If you are using the sprity Handlebars instance the following helpers are availa
 
 * **cssesc** - escapes css classnames
 * **escimage** - escapes image urls so they are valid for use in css
+* **baseDim** - calculates the base width, height, x or y needed for css positioning based on the given width, height, x or y
 
 Feel free to use what ever template engine you want to use. But keep in mind that you need to handle the appropriate css escaping.
 
