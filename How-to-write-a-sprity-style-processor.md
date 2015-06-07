@@ -23,6 +23,8 @@ The process method is called to create the styles. This is where the template an
   * **layout** - object with the layout data
     * **height** - height of the layout &lt;*Number*&gt;
     * **width** - width of the layout &lt;*Number*&gt;
+    * **baseWidth** - width of the smallest dimension of the tile &lt;*Number*&gt;
+    * **baseHeight** - height of the smallest dimension of the tile &lt;*Number*&gt;
     * **items** - array of objects with information about the tiles &lt;*Array*&gt;
       * **height** - height of the tile &lt;*Number*&gt;
       * **width** - width of the tile &lt;*Number*&gt;

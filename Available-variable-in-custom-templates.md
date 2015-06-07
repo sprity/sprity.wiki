@@ -9,6 +9,8 @@
     * **items** - array of objects with information about the tiles &lt;*Array*&gt;
       * **height** - height of the tile &lt;*Number*&gt;
       * **width** - width of the tile &lt;*Number*&gt;
+      * **baseWidth** - width of the smallest dimension of the tile &lt;*Number*&gt;
+      * **baseHeight** - height of the smallest dimension of the tile &lt;*Number*&gt;
       * **meta** - object of meta information of the tile
         * **base** - base path of the tile image &lt;*String*&gt;
         * **contents** - contents of the tile image &lt;*Buffer*&gt;
@@ -29,6 +31,8 @@
     * **ratio** - scaling ratio of the sprite &lt;*Number*&gt;
     * **width** - width of the sprite &lt;*Number*&gt;
     * **height** - height of the sprite &lt;*Number*&gt;
+    * **baseWidth** - width of the smallest dimension of the sprite &lt;*Number*&gt;
+    * **baseHeight** - height of the smallest dimension of the sprite &lt;*Number*&gt;
 
 Example template:
 
